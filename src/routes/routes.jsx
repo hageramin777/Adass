@@ -3,7 +3,7 @@ import MainLayout from "../layouts/mainLayout/MainLayout";
 import Home from "../features/home/Home";
 import Blogs from "../features/blog/pages/Blogs";
 import BlogDetails from "../features/blog/pages/BlogDetails";
-import AboutUs from "../features/aboutUs/AboutUs";
+import AboutUs from "../features/aboutUs/aboutUs";
 export const routes = createBrowserRouter([
   {
     path: "/",
